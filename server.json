@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "org.gigngo/marketplace",
+  "description": "Search the GigNGo local-services marketplace: find local workers by service and city, check availability, browse open tasks, and read public worker profiles. Read-only, no authentication. Covers 30 home-service categories across all 50 US states.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gigngo.org",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gigngo.org/mcp"
+    }
+  ]
+}
